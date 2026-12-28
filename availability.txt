@@ -1,7 +1,7 @@
-igareck — ❌
-vlessforu — ❌
-AetrisVPN — ❌
-bunker — ❌
-mifa — ❌
-roskompozor — ❌
-FreeCFG — ❌
+igareck — 0.0% (0/113)
+vlessforu — 28.6% (128/448)
+AetrisVPN — 0.0% (0/148)
+bunker — 7.7% (3/39)
+mifa — 32.1% (25/78)
+roskompozor — 11.5% (223/1942)
+FreeCFG — 3.7% (1/27)
